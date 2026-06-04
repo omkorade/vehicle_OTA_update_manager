@@ -1,0 +1,8 @@
+build/
+*.user
+*.autosave
+*.obj
+*.exe
+*.dll
+*.pdb
+ota_manager.db
