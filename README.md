@@ -1,4 +1,4 @@
-my name is om korade im gay 
+
 # Secure Vehicle OTA Update Management System
 
 A final-year project prototype built with C++ and Qt for managing over-the-air software updates for connected vehicles.
